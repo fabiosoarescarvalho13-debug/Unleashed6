@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Configurações | Unleashed Admin</title>
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+<link rel="stylesheet" href="../assets/css/settings.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<canvas id="particles"></canvas>
+
+
+
+<aside class="sidebar">
+
+
+<div class="sidebar-logo">
+
+<img src="../assets/images/logo.jpeg">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+    <i class="fa-solid fa-house"></i>
+    Dashboard
+</a>
+
+
+<a href="clients.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+<a href="projects.html">
+
+<i class="fa-solid fa-folder-open"></i>
+
+Projetos
+
+</a>
+
+
+<a href="messages.html">
+
+<i class="fa-solid fa-envelope"></i>
+
+Mensagens
+
+</a>
+
+
+<a href="team.html">
+
+<i class="fa-solid fa-user-group"></i>
+
+Equipe
+
+</a>
+
+
+<a class="active">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+</nav>
+
+
+
+<button class="logout" onclick="logout()">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+<main class="dashboard">
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+
+Configurações
+
+</h1>
+
+
+<p>
+
+Gerencie sua conta e preferências.
+
+</p>
+
+
+</div>
+
+
+
+<div class="admin-profile">
+
+
+<i class="fa-solid fa-circle-user"></i>
+
+
+<span>
+
+Administrador
+
+</span>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+<section class="panel settings-box">
+
+
+<h2>
+
+Perfil
+
+</h2>
+
+
+
+<input 
+id="adminName"
+placeholder="Nome">
+
+
+<input 
+id="adminEmail"
+placeholder="Email">
+
+
+
+<h2>
+
+Segurança
+
+</h2>
+
+
+<div class="password-box">
+
+<input 
+id="adminPassword"
+type="password"
+placeholder="Nova senha">
+
+
+<i 
+id="togglePassword"
+class="fa-solid fa-eye">
+
+</i>
+
+</div>
+
+
+
+
+
+<h2>
+
+Aparência
+
+</h2>
+
+
+
+<select id="theme">
+
+
+<option value="dark">
+
+Dark
+
+</option>
+
+
+<option value="light">
+
+Light
+
+</option>
+
+
+</select>
+
+
+
+
+
+<button 
+id="saveSettings"
+class="login-btn">
+
+
+<i class="fa-solid fa-save"></i>
+
+Salvar Configurações
+
+
+</button>
+
+
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+
+<script src="../assets/js/admin.js"></script>
+
+<script src="../assets/js/settings.js"></script>
+
+
+</body>
+
+</html>

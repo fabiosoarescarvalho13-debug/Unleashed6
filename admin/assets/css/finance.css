@@ -1,0 +1,827 @@
+/*==================================================
+                    FINANCE
+==================================================*/
+
+
+/*==============================
+        TOOLBAR
+==============================*/
+
+.finance-toolbar{
+
+display:flex;
+
+justify-content:flex-end;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+
+
+/*==============================
+        TABLE
+==============================*/
+
+
+.finance-table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:rgba(17,24,39,.7);
+
+border-radius:15px;
+
+overflow:hidden;
+
+}
+
+
+
+.finance-table th{
+
+padding:16px;
+
+text-align:left;
+
+font-size:14px;
+
+color:#a1a1aa;
+
+border-bottom:1px solid rgba(255,255,255,.1);
+
+}
+
+
+
+.finance-table td{
+
+padding:16px;
+
+color:#e5e7eb;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+
+
+.finance-table tr:hover{
+
+background:rgba(139,92,246,.08);
+
+}
+
+
+
+
+
+/*==============================
+        ACTION BUTTONS
+==============================*/
+
+
+.finance-actions{
+
+display:flex;
+
+gap:10px;
+
+}
+
+
+
+.finance-actions button{
+
+
+border:none;
+
+padding:8px 14px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+color:white;
+
+font-size:14px;
+
+transition:.3s;
+
+}
+
+
+
+.edit-finance{
+
+background:#2563eb;
+
+}
+
+
+
+.edit-finance:hover{
+
+background:#3b82f6;
+
+transform:translateY(-2px);
+
+}
+
+
+
+.delete-finance{
+
+background:#dc2626;
+
+}
+
+
+
+.delete-finance:hover{
+
+background:#ef4444;
+
+transform:translateY(-2px);
+
+}
+
+
+
+
+
+/*==============================
+        STATUS
+==============================*/
+
+
+.finance-status{
+
+
+padding:6px 12px;
+
+border-radius:20px;
+
+font-size:13px;
+
+font-weight:600;
+
+display:inline-block;
+
+
+}
+
+
+
+.finance-status.pago{
+
+background:rgba(34,197,94,.15);
+
+color:#22c55e;
+
+}
+
+
+
+.finance-status.pendente{
+
+background:rgba(234,179,8,.15);
+
+color:#eab308;
+
+}
+
+
+
+
+
+/*==============================
+        MODAL FINANCEIRO
+==============================*/
+
+
+#financeModal .modal-content{
+
+
+background:#111827;
+
+
+border:1px solid rgba(139,92,246,.35);
+
+
+box-shadow:
+
+0 0 30px rgba(139,92,246,.25);
+
+
+}
+
+
+
+
+
+/*==============================
+        INPUTS
+==============================*/
+
+
+#financeModal input,
+#financeModal select{
+
+
+width:100%;
+
+
+padding:14px 16px;
+
+
+margin-bottom:15px;
+
+
+background:#0f172a;
+
+
+border:1px solid rgba(255,255,255,.15);
+
+
+border-radius:12px;
+
+
+color:white;
+
+
+font-size:15px;
+
+
+outline:none;
+
+
+transition:.3s;
+
+
+}
+
+
+
+#financeModal input::placeholder{
+
+
+color:#9ca3af;
+
+
+}
+
+
+
+#financeModal input:focus,
+#financeModal select:focus{
+
+
+border-color:#8b5cf6;
+
+
+box-shadow:
+
+0 0 12px rgba(139,92,246,.45);
+
+
+}
+
+
+
+
+
+#financeModal select option{
+
+
+background:#111827;
+
+color:white;
+
+
+}
+
+
+
+
+
+/*==============================
+        MODAL BUTTONS
+==============================*/
+
+
+#financeModal .modal-buttons{
+
+
+display:flex;
+
+justify-content:flex-end;
+
+gap:15px;
+
+margin-top:15px;
+
+
+}
+
+
+
+
+#financeModal .table-btn{
+
+
+background:#374151;
+
+
+color:white;
+
+
+border:none;
+
+
+padding:12px 22px;
+
+
+border-radius:10px;
+
+
+cursor:pointer;
+
+
+transition:.3s;
+
+
+}
+
+
+
+#financeModal .table-btn:hover{
+
+
+background:#4b5563;
+
+
+}
+
+
+
+
+
+#financeModal .login-btn{
+
+
+background:#7c3aed;
+
+
+color:white;
+
+
+border:none;
+
+
+padding:12px 25px;
+
+
+border-radius:10px;
+
+
+cursor:pointer;
+
+
+transition:.3s;
+
+
+}
+
+
+
+#financeModal .login-btn:hover{
+
+
+background:#9333ea;
+
+
+transform:translateY(-2px);
+
+
+}
+
+
+
+
+
+/*==============================
+        RESPONSIVO
+==============================*/
+
+
+@media(max-width:700px){
+
+
+.finance-table{
+
+
+font-size:13px;
+
+}
+
+
+
+.finance-table th,
+.finance-table td{
+
+
+padding:10px;
+
+
+}
+
+
+}
+
+/*================================
+        FINANCE MODAL FIX
+================================*/
+
+
+#financeModal{
+
+z-index:9999;
+
+}
+
+
+
+#financeModal .modal-content h2{
+
+color:white;
+
+margin-bottom:20px;
+
+font-family:'Oxanium',sans-serif;
+
+}
+
+
+
+
+#financeModal input,
+#financeModal select{
+
+display:block;
+
+box-sizing:border-box;
+
+width:100% !important;
+
+height:50px;
+
+
+background:#0b1120 !important;
+
+
+color:#fff !important;
+
+
+border:1px solid #374151 !important;
+
+
+border-radius:12px !important;
+
+
+padding:0 16px !important;
+
+
+margin:12px 0 !important;
+
+
+font-size:15px;
+
+
+}
+
+
+
+
+#financeModal input:focus,
+#financeModal select:focus{
+
+
+border-color:#8b5cf6 !important;
+
+
+outline:none;
+
+
+box-shadow:
+
+0 0 15px rgba(139,92,246,.5);
+
+
+}
+
+
+
+
+
+#financeModal select{
+
+
+cursor:pointer;
+
+}
+
+
+
+
+#financeModal select option{
+
+
+background:#111827;
+
+color:white;
+
+
+}
+
+
+
+
+
+#financeModal .modal-buttons{
+
+
+display:flex !important;
+
+
+gap:15px !important;
+
+
+margin-top:20px !important;
+
+
+}
+
+
+
+
+
+#financeModal button{
+
+
+font-family:'Inter',sans-serif;
+
+font-weight:600;
+
+}
+
+
+
+
+
+#financeModal #closeFinance{
+
+
+background:#374151 !important;
+
+
+color:white !important;
+
+
+padding:12px 25px;
+
+
+border-radius:10px;
+
+
+border:none;
+
+
+cursor:pointer;
+
+
+}
+
+
+
+
+#financeModal #closeFinance:hover{
+
+
+background:#4b5563 !important;
+
+
+}
+
+
+
+
+#financeModal #saveFinance{
+
+
+background:#7c3aed !important;
+
+
+color:white !important;
+
+
+padding:12px 25px;
+
+
+border-radius:10px;
+
+
+border:none;
+
+
+cursor:pointer;
+
+
+}
+
+
+
+
+#financeModal #saveFinance:hover{
+
+
+background:#9333ea !important;
+
+
+}
+
+#saveFinance{
+
+background:#7c3aed !important;
+
+color:white !important;
+
+padding:12px 25px !important;
+
+border:none !important;
+
+border-radius:10px !important;
+
+cursor:pointer;
+
+font-size:15px;
+
+font-weight:600;
+
+}
+
+
+#closeFinance{
+
+background:#374151 !important;
+
+color:white !important;
+
+padding:12px 25px !important;
+
+border:none !important;
+
+border-radius:10px !important;
+
+cursor:pointer;
+
+font-size:15px;
+
+}
+
+/*================================
+        ARREDONDAR MODAL FINANCE
+================================*/
+
+
+#financeModal .modal-content{
+
+border-radius:25px !important;
+
+padding:30px !important;
+
+background:#111827;
+
+
+border:1px solid rgba(139,92,246,.35);
+
+
+box-shadow:
+
+0 0 40px rgba(139,92,246,.25);
+
+
+}
+
+#financeModal .modal-content::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:25px;
+
+pointer-events:none;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+rgba(139,92,246,.15),
+
+transparent
+
+);
+
+}
+
+/*================================
+        BOTÃO EXCLUIR FINANCE
+================================*/
+
+
+.delete-finance{
+
+background:linear-gradient(
+135deg,
+#dc2626,
+#991b1b
+);
+
+
+color:white;
+
+
+border:none;
+
+
+padding:10px 16px;
+
+
+border-radius:12px;
+
+
+cursor:pointer;
+
+
+font-weight:600;
+
+
+display:inline-flex;
+
+
+align-items:center;
+
+
+gap:8px;
+
+
+transition:.3s;
+
+
+box-shadow:
+
+0 0 12px rgba(220,38,38,.25);
+
+
+}
+
+
+
+.delete-finance:hover{
+
+
+background:linear-gradient(
+135deg,
+#ef4444,
+#b91c1c
+);
+
+
+transform:translateY(-3px);
+
+
+box-shadow:
+
+0 0 20px rgba(239,68,68,.45);
+
+
+}
+
+
+
+.delete-finance:active{
+
+
+transform:scale(.95);
+
+
+}

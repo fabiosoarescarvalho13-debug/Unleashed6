@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Perfil do Cliente | Unleashed Admin</title>
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+<link rel="stylesheet" href="../assets/css/client-profile.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<img src="../assets/images/logo.jpeg">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+
+<nav>
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a href="clients.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+</nav>
+
+
+</aside>
+
+
+
+<main class="client-profile">
+
+
+<header class="profile-top">
+
+
+<a href="clients.html" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Voltar
+
+</a>
+
+
+</header>
+
+
+
+<section class="profile-header">
+
+
+<div class="profile-avatar">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+
+
+<div>
+
+<h1 id="clientName">
+
+Cliente
+
+</h1>
+
+
+<p id="clientCompany">
+
+Empresa
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="profile-cards">
+
+
+<div class="profile-card">
+
+<i class="fa-solid fa-briefcase"></i>
+
+<h3>Serviço</h3>
+
+<p id="clientService">
+
+-
+
+</p>
+
+</div>
+
+
+
+<div class="profile-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h3>Status</h3>
+
+<p id="clientStatus">
+
+-
+
+</p>
+
+</div>
+
+
+
+<div class="profile-card">
+
+<i class="fa-solid fa-calendar"></i>
+
+<h3>Cadastro</h3>
+
+<p id="clientDate">
+
+-
+
+</p>
+
+</div>
+
+
+
+</section>
+
+
+<section class="projects-section">
+
+
+<div class="projects-header">
+
+<h2>
+
+Projetos
+
+</h2>
+
+
+<button id="newProject">
+
+<i class="fa-solid fa-plus"></i>
+
+Novo Projeto
+
+</button>
+
+
+</div>
+
+
+
+<div id="projectsList">
+
+
+</div>
+
+
+
+</section>
+
+
+<section class="profile-notes">
+
+
+<h2>
+
+Observações
+
+</h2>
+
+
+<textarea id="clientNotes"
+placeholder="Digite informações internas do cliente...">
+</textarea>
+
+
+<button id="saveNotes">
+
+Salvar observações
+
+</button>
+
+
+</section>
+
+
+
+</main>
+
+<div id="projectModal" class="modal">
+
+
+<div class="modal-content">
+
+
+<h2>Novo Projeto</h2>
+
+
+<input 
+id="projectName"
+placeholder="Nome do projeto">
+
+
+
+<input
+id="projectCategory"
+placeholder="Categoria">
+
+
+
+<input
+id="projectDate"
+type="date">
+
+
+
+<select id="projectStatus">
+
+
+<option value="Planejamento">
+
+Planejamento
+
+</option>
+
+
+<option value="Em andamento">
+
+Em andamento
+
+</option>
+
+
+<option value="Finalizado">
+
+Finalizado
+
+</option>
+
+
+</select>
+
+
+
+<div class="modal-buttons">
+
+
+<button id="cancelProject">
+
+Cancelar
+
+</button>
+
+
+<button id="saveProject">
+
+Salvar
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+<section class="files-section">
+
+
+<div class="files-header">
+
+<h2>
+Arquivos
+</h2>
+
+
+<label class="upload-btn">
+
+<i class="fa-solid fa-upload"></i>
+
+Adicionar arquivo
+
+
+<input 
+type="file"
+id="fileUpload"
+hidden>
+
+</label>
+
+
+</div>
+
+
+
+<div id="filesList">
+
+</div>
+
+
+</section>
+
+<script src="../assets/js/client-profile.js"></script>
+
+
+</body>
+
+</html>

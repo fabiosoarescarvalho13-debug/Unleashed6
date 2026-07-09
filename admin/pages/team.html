@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Equipe | Unleashed Admin</title>
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+<link rel="stylesheet" href="../assets/css/team.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<canvas id="particles"></canvas>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<div class="sidebar-logo">
+
+<img src="../assets/images/logo.jpeg">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a href="clients.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+<a href="projects.html">
+
+<i class="fa-solid fa-folder-open"></i>
+
+Projetos
+
+</a>
+
+
+<a href="team.html" class="active">
+
+<i class="fa-solid fa-user-group"></i>
+
+Equipe
+
+</a>
+
+
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+
+</nav>
+
+
+
+<button class="logout" onclick="logout()">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+<!-- MAIN -->
+
+
+<main class="dashboard">
+
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+
+Equipe
+
+</h1>
+
+
+<p>
+
+Gerencie os membros da Unleashed.
+
+</p>
+
+
+</div>
+
+
+
+<div class="admin-profile">
+
+
+<i class="fa-solid fa-circle-user"></i>
+
+
+<span>
+
+Administrador
+
+</span>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+<section class="panel team-header">
+
+
+<h2>
+
+Membros da Equipe
+
+</h2>
+
+
+<button 
+id="newMemberBtn"
+class="login-btn">
+
+
+<i class="fa-solid fa-user-plus"></i>
+
+Novo Membro
+
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+<section class="panel">
+
+
+<table class="team-table">
+
+
+<thead>
+
+
+<tr>
+
+<th>Nome</th>
+
+<th>Cargo</th>
+
+<th>Setor</th>
+
+<th>Status</th>
+
+<th>Ações</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="teamList">
+
+
+
+</tbody>
+
+
+
+</table>
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+
+
+
+<!-- MODAL -->
+
+
+<div id="teamModal" class="modal">
+
+
+<div class="modal-content">
+
+
+<h2>
+
+Novo Membro
+
+</h2>
+
+
+
+<input 
+id="memberName"
+placeholder="Nome">
+
+
+
+<input 
+id="memberRole"
+placeholder="Cargo">
+
+
+
+<input 
+id="memberDepartment"
+placeholder="Setor">
+
+
+
+<select id="memberStatus">
+
+
+<option>
+
+Ativo
+
+</option>
+
+
+<option>
+
+Ausente
+
+</option>
+
+
+<option>
+
+Férias
+
+</option>
+
+
+</select>
+
+
+
+
+
+<div class="modal-buttons">
+
+
+<button 
+id="closeTeamModal"
+class="table-btn">
+
+Cancelar
+
+</button>
+
+
+
+<button
+id="saveMember"
+class="login-btn">
+
+Salvar
+
+</button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<script src="../assets/js/admin.js"></script>
+
+<script src="../assets/js/team.js"></script>
+
+
+</body>
+
+</html>

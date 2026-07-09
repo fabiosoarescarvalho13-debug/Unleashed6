@@ -1,0 +1,285 @@
+/*==============================
+        MESSAGES
+==============================*/
+
+
+.message-tools{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+
+
+#messagesContainer{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+
+
+.message-card{
+
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.1);
+
+padding:20px;
+
+border-radius:15px;
+
+
+}
+
+
+
+.message-card h3{
+
+margin-bottom:8px;
+
+}
+
+
+
+.message-card p{
+
+color:#aaa;
+
+}
+
+
+
+.message-actions{
+
+display:flex;
+
+gap:10px;
+
+margin-top:15px;
+
+}
+
+
+
+.message-actions button{
+
+
+padding:8px 15px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+color:white;
+
+
+}
+
+
+
+.read-btn{
+
+background:#16a34a;
+
+}
+
+
+
+.delete-message{
+
+background:#dc2626;
+
+}
+
+
+
+
+#messageModal textarea{
+
+
+width:100%;
+
+height:120px;
+
+resize:none;
+
+
+background:#111;
+
+color:white;
+
+border:1px solid #333;
+
+border-radius:10px;
+
+padding:15px;
+
+margin-bottom:15px;
+
+
+}
+
+/*==============================
+        MODAL MENSAGENS
+==============================*/
+
+
+#messageModal .modal-content{
+
+    width: 420px;
+    padding: 30px;
+
+}
+
+
+
+/* INPUTS */
+
+#messageModal input,
+#messageModal textarea{
+
+    width:100%;
+
+    box-sizing:border-box;
+
+    padding:14px;
+
+    margin-bottom:15px;
+
+    background:#151515;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+
+
+#messageModal input:focus,
+#messageModal textarea:focus{
+
+    border-color:#8b5cf6;
+
+}
+
+
+
+/* PLACEHOLDER */
+
+#messageModal input::placeholder,
+#messageModal textarea::placeholder{
+
+    color:#888;
+
+}
+
+
+
+/* TEXTAREA */
+
+#messageModal textarea{
+
+    height:120px;
+
+    resize:none;
+
+}
+
+
+
+/* BOTÕES */
+
+#messageModal .modal-buttons{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:12px;
+
+    margin-top:10px;
+
+}
+
+
+
+/* CANCELAR */
+
+#closeMessage{
+
+    background:#333;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+
+
+#closeMessage:hover{
+
+    background:#444;
+
+}
+
+/* MENSAGEM NÃO LIDA */
+
+.message-card.unread{
+
+border-left:4px solid #8b5cf6;
+
+}
+
+
+
+/* MENSAGEM LIDA */
+
+.message-card.read{
+
+opacity:.75;
+
+}
+
+
+
+/* BOTÃO LIDA */
+
+.read-btn{
+
+background:#16a34a;
+
+}
+
+
+
+.read-btn:hover{
+
+opacity:.8;
+
+}

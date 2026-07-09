@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Clientes | Unleashed Admin</title>
+
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+<link rel="stylesheet"
+href="../assets/css/clients.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<img src="../assets/images/logo.jpeg">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+<nav>
+
+<a href="../dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+
+<a class="active">
+<i class="fa-solid fa-users"></i>
+Clientes
+</a>
+
+<a href="projects.html">
+<i class="fa-solid fa-folder-open"></i>
+Projetos
+</a>
+
+<a href="messages.html">
+<i class="fa-solid fa-envelope"></i>
+Mensagens
+</a>
+
+<a href="team.html">
+<i class="fa-solid fa-user-group"></i>
+Equipe
+</a>
+
+<a href="settings.html">
+<i class="fa-solid fa-gear"></i>
+Configurações
+</a>
+
+</nav>
+
+<button onclick="logout()" class="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="dashboard">
+
+<header class="topbar">
+
+<div>
+
+<h1>Clientes</h1>
+
+<p>Gerencie todos os clientes da Unleashed.</p>
+
+</div>
+
+<div class="admin-profile">
+
+<i class="fa-solid fa-circle-user"></i>
+
+<span>Administrador</span>
+
+</div>
+
+</header>
+
+<!-- CARDS -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2 id="activeClients">0</h2>
+<p>Clientes Ativos</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-folder-open"></i>
+
+<h2 id="totalProjects">0</h2>
+<p>Projetos</p>
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-user-plus"></i>
+
+<h2 id="newClients">0</h2>
+<p>Novos este mês</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-star"></i>
+
+<h2 id="satisfaction">98%</h2>
+<p>Satisfação</p>
+</div>
+
+</section>
+
+<!-- FERRAMENTAS -->
+
+<section class="panel">
+
+<div class="clients-toolbar">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchClient"
+placeholder="Pesquisar cliente...">
+
+</div>
+
+<select id="statusFilter">
+
+<option value="Todos">
+Todos
+</option>
+
+<option value="Ativo">
+Ativo
+</option>
+
+<option value="Em andamento">
+Em andamento
+</option>
+
+<option value="Finalizado">
+Finalizado
+</option>
+
+<option value="Cancelado">
+Cancelado
+</option>
+
+</select>
+
+<button class="login-btn" id="newClientBtn">
+    <i class="fa-solid fa-plus"></i>
+    Novo Cliente
+</button>
+
+</div>
+
+</section>
+
+<!-- TABELA -->
+
+<section class="panel">
+
+<table class="client-table">
+
+<thead>
+
+<tr>
+
+<th>Nome</th>
+
+<th>Empresa</th>
+
+<th>Serviço</th>
+
+<th>Status</th>
+
+<th>Ações</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>João Silva</td>
+
+<td>Silva Tech</td>
+
+<td>Website</td>
+
+<td><span class="status ${client.status
+.toLowerCase()
+.replace(" ","-")}">
+
+${client.status}
+
+</span></td>
+
+<td>
+
+<button class="table-btn edit-btn">
+    <i class="fa-solid fa-pen"></i>
+    Editar
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Maria Costa</td>
+
+<td>MC Store</td>
+
+<td>Branding</td>
+
+<td><span class="status progress">Em andamento</span></td>
+
+<td>
+
+<button class="table-btn edit-btn">
+    <i class="fa-solid fa-pen"></i>
+    Editar
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Pedro Santos</td>
+
+<td>AutoCar</td>
+
+<td>Sistema Web</td>
+
+<td><span class="status finished">Finalizado</span></td>
+
+<td>
+
+<button class="table-btn edit-btn">
+    <i class="fa-solid fa-pen"></i>
+    Editar
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+<div id="clientModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Novo Cliente</h2>
+
+<input
+type="text"
+id="clientName"
+placeholder="Nome">
+
+<input
+type="text"
+id="clientCompany"
+placeholder="Empresa">
+
+<input
+type="text"
+id="clientService"
+placeholder="Serviço">
+
+<select id="clientStatus">
+
+<option value="Ativo">
+Ativo
+</option>
+
+<option value="Em andamento">
+Em andamento
+</option>
+
+<option value="Finalizado">
+Finalizado
+</option>
+
+<option value="Cancelado">
+Cancelado
+</option>
+
+</select>
+
+<div class="modal-buttons">
+
+<button
+id="cancelModal"
+class="table-btn">
+
+Cancelar
+
+</button>
+
+<button id="saveClient" class="login-btn">
+    Salvar Cliente
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script src="../assets/js/admin.js"></script>
+
+<script src="../assets/js/clients.js"></script>
+
+
+
+</body>
+
+</html>

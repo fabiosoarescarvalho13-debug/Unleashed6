@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projetos | Unleashed Admin</title>
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+<link rel="stylesheet" href="../assets/css/projects.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<aside class="sidebar">
+
+
+<div class="sidebar-logo">
+
+<img src="../assets/images/logo.jpeg">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a href="clients.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+
+<a class="active">
+
+<i class="fa-solid fa-folder-open"></i>
+
+Projetos
+
+</a>
+
+
+</nav>
+
+
+
+</aside>
+
+
+
+
+<main class="dashboard">
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+
+Projetos
+
+</h1>
+
+
+<p>
+
+Gerencie todos os projetos da Unleashed.
+
+</p>
+
+</div>
+
+
+
+<button id="newProjectBtn"
+class="login-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+Novo Projeto
+
+</button>
+
+
+</header>
+
+
+
+
+
+<section id="projectsContainer"
+class="projects-grid">
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+<div id="projectModal"
+class="modal">
+
+
+<div class="modal-content">
+
+
+<h2>
+
+Novo Projeto
+
+</h2>
+
+
+<input id="projectName"
+placeholder="Nome do projeto">
+
+
+<select id="projectClient">
+
+<option value="">
+Selecionar cliente
+</option>
+
+</select>
+
+
+<select id="projectStatus">
+
+
+<option>
+Planejamento
+</option>
+
+
+<option>
+Em andamento
+</option>
+
+
+<option>
+Finalizado
+</option>
+
+
+</select>
+
+
+
+<div class="modal-buttons">
+
+<button id="closeModal">
+Cancelar
+</button>
+
+
+<button id="saveProject">
+Salvar
+</button>
+
+</div>
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+<script src="../assets/js/projects.js"></script>
+
+
+</body>
+
+</html>

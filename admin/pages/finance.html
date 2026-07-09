@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Financeiro | Unleashed Admin</title>
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+<link rel="stylesheet" href="../assets/css/finance.css">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<canvas id="particles"></canvas>
+
+
+
+<aside class="sidebar">
+
+
+<div class="sidebar-logo">
+
+<img src="../assets/images/logo.jpeg">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+
+
+<nav>
+
+
+<a href="../dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a href="clients.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+
+<a href="projects.html">
+
+<i class="fa-solid fa-folder-open"></i>
+
+Projetos
+
+</a>
+
+
+<a href="messages.html">
+
+<i class="fa-solid fa-envelope"></i>
+
+Mensagens
+
+</a>
+
+
+<a href="team.html">
+
+<i class="fa-solid fa-user-group"></i>
+
+Equipe
+
+</a>
+
+
+<a href="finances.html" class="active">
+
+<i class="fa-solid fa-wallet"></i>
+
+Financeiro
+
+</a>
+
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+
+
+</nav>
+
+
+<button class="logout" onclick="logout()">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+
+</aside>
+
+
+
+
+
+
+<main class="dashboard">
+
+
+<header class="topbar">
+
+
+<div>
+
+<h1>
+
+Financeiro
+
+</h1>
+
+
+<p>
+
+Controle financeiro da Unleashed.
+
+</p>
+
+
+</div>
+
+
+
+<div class="admin-profile">
+
+<i class="fa-solid fa-circle-user"></i>
+
+<span>
+
+Administrador
+
+</span>
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+<section class="cards">
+
+
+<div class="card">
+
+<i class="fa-solid fa-arrow-trend-up"></i>
+
+<h2 id="income">
+
+R$ 0
+
+</h2>
+
+<p>
+
+Receitas
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-arrow-trend-down"></i>
+
+<h2 id="expense">
+
+R$ 0
+
+</h2>
+
+<p>
+
+Despesas
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h2 id="balance">
+
+R$ 0
+
+</h2>
+
+<p>
+
+Saldo
+
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="panel finance-toolbar">
+
+
+<button 
+id="newTransaction"
+class="login-btn">
+
+
+<i class="fa-solid fa-plus"></i>
+
+Nova Movimentação
+
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="panel">
+
+
+<table class="finance-table">
+
+
+<thead>
+
+
+<tr>
+
+<th>Descrição</th>
+
+<th>Tipo</th>
+
+<th>Valor</th>
+
+<th>Status</th>
+
+<th>Ações</th>
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="financeList">
+
+
+</tbody>
+
+
+
+</table>
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+<div id="financeModal" class="modal">
+
+
+<div class="modal-content">
+
+
+<h2>
+
+Nova Movimentação
+
+</h2>
+
+
+
+<input id="financeDescription" placeholder="Descrição">
+
+<input id="financeValue" type="number" placeholder="Valor">
+
+
+<select id="financeType">
+
+<option value="Receita">
+Receita
+</option>
+
+<option value="Despesa">
+Despesa
+</option>
+
+</select>
+
+
+<select id="financeStatus">
+
+<option>
+Pago
+</option>
+
+<option>
+Pendente
+</option>
+
+</select>
+
+
+<div class="modal-buttons">
+
+<button
+id="closeFinance"
+class="table-btn">
+
+Cancelar
+
+</button>
+
+
+<button 
+id="saveFinance"
+class="login-btn">
+
+Salvar
+
+</button>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<script src="../assets/js/admin.js"></script>
+
+<script src="../assets/js/finance.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Unleashed Admin</title>
+
+<link rel="icon"
+href="assets/images/logo.jpeg">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&family=Inter:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="assets/css/admin.css">
+
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<!--================ SIDEBAR ================-->
+
+<aside class="sidebar">
+
+<div class="sidebar-logo">
+
+<img
+src="assets/images/logo.jpeg"
+alt="Unleashed">
+
+<h2>UNLEASHED</h2>
+
+<span>ADMIN PANEL</span>
+
+</div>
+
+<nav>
+
+<a class="active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+<a href="pages/clients.html">
+
+<i class="fa-solid fa-users"></i>
+
+Clientes
+
+</a>
+
+<a href="pages/projects.html">
+
+<i class="fa-solid fa-folder-open"></i>
+
+Projetos
+
+</a>
+
+<a href="pages/messages.html">
+
+<i class="fa-solid fa-envelope"></i>
+
+Mensagens
+
+</a>
+
+<a href="pages/team.html">
+
+<i class="fa-solid fa-user-group"></i>
+
+Equipe
+
+</a>
+
+
+<a href="pages/finance.html">
+
+<i class="fa-solid fa-wallet"></i>
+
+Financeiro
+
+</a>
+
+
+<a href="pages/settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Configurações
+
+</a>
+
+</nav>
+
+<button
+onclick="logout()"
+class="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Sair
+
+</button>
+
+</aside>
+
+<!--================ MAIN ================-->
+
+<main class="dashboard">
+
+<header class="topbar">
+
+<div class="top-left">
+
+<button id="menuToggle" class="menu-toggle">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div>
+
+<h1>Dashboard</h1>
+
+<p>Bem-vindo ao painel administrativo da Unleashed.</p>
+
+</div>
+
+</div>
+
+<div class="top-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+placeholder="Pesquisar...">
+
+</div>
+
+<button class="notification-btn" id="notificationBtn">
+
+<i class="fa-solid fa-bell"></i>
+
+<span id="notificationCount">0</span>
+
+</button>
+
+<div id="notificationPanel" class="notification-panel">
+
+
+<h3>
+
+Notificações
+
+</h3>
+
+
+<div id="notificationList">
+
+</div>
+
+
+<button id="clearNotifications">
+
+Marcar todas como lidas
+
+</button>
+
+
+</div>
+
+<div class="admin-profile">
+
+<i class="fa-solid fa-circle-user"></i>
+
+<span>Administrador</span>
+
+</div>
+
+</div>
+
+</header>
+
+<div id="overlay"></div>
+
+<!--================ CARDS ================-->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>0</h2>
+
+<p>Clientes</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-folder-open"></i>
+
+<h2>0</h2>
+
+<p>Projetos</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-envelope"></i>
+
+<h2>0</h2>
+
+<p>Mensagens</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h2>100%</h2>
+
+<p>Sistema Online</p>
+
+</div>
+
+</section>
+
+<!--================ PAINEL ================-->
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Resumo</h2>
+
+<p>
+
+Bem-vindo ao sistema administrativo da
+Unleashed Technologies.
+
+Este painel permitirá futuramente gerenciar:
+
+</p>
+
+<ul>
+
+<li>Clientes</li>
+
+<li>Projetos</li>
+
+<li>Equipe</li>
+
+<li>Mensagens</li>
+
+<li>Financeiro</li>
+
+<li>Configurações</li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>Status do Sistema</h2>
+
+<p>
+
+🟢 Landing Page Online
+
+</p>
+
+<p>
+
+🟢 GitHub Pages Operacional
+
+</p>
+
+<p>
+
+🟢 Painel Administrativo Ativo
+
+</p>
+
+<p>
+
+🟡 Backend em desenvolvimento
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="assets/js/admin.js"></script>
+
+</body>
+
+</html>
